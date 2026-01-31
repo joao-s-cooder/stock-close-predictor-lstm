@@ -1,0 +1,8 @@
+{
+    "input_size": 1,
+    "hidden_size": 50,
+    "num_layers": 2,
+    "dropout": 0.2,
+    "scaler_min": -0.10348712171566622,
+    "scaler_scale": 0.030942269060828632
+}

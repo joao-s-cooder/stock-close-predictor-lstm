@@ -1,0 +1,17 @@
+.git
+.gitignore
+__pycache__
+venv/
+.env
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache
+notebooks/
+tests/
+data/
+README.md
+task.md
+implementation_plan.md
+walkthrough.md
+evaluation_report.md

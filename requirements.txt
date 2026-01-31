@@ -1,0 +1,12 @@
+yfinance
+pandas
+python-dotenv
+pyarrow
+torch
+scikit-learn
+matplotlib
+flask
+prometheus-flask-exporter
+gunicorn
+seaborn
+jupyter
